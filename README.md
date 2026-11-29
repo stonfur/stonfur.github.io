@@ -4,7 +4,7 @@
 
 本项目基于开源 GitHub Pages 个人学术主页项目改造，主要 HTML 布局与视觉基础来自 [ShuaifeiChen273/ShuaifeiChen273.github.io](https://github.com/shuaifeichen273/shuaifeichen273.github.io)：沿用 Jemdoc 风格的左侧分类导航、右侧正文、资料表格、蓝色标题线与紧凑列表。论文的 Journal / Conference 分类和专利的分组组织参考 [liyouSEU/liyouSEU.github.io](https://github.com/liyouseu/liyouseu.github.io)。原项目的 GPL-3.0 `LICENSE` 已保留。
 
-当前版本已根据“成果整理”材料及后续更新填入 17 篇已发表期刊论文、12 篇会议论文、15 项中国发明专利、1 项已授权美国发明专利和 5 项主持项目，并已补充证件照、联系方式、中英文个人简介、学术经历、博士学位论文和奖励。29 篇论文及博士学位论文的全文 PDF 存放在 `paper/` 目录；美国专利证书及全文 PDF 存放在 `patent/` 目录。论文题目、学位论文题目和美国专利题目可直接点击查看全文，论文通讯作者以姓名右上角 `*` 标注。在审论文和在审专利按要求不展示，首页不设置 News、Research Interests 或 Awards and Honors 区块。项目中不包含参考主页作者的个人数据、照片或学术成果。
+当前版本已根据“成果整理”材料及后续更新填入 17 篇已发表期刊论文、13 篇会议论文、15 项中国发明专利、1 项已授权美国发明专利和 5 项主持项目，并已补充证件照、联系方式、中英文个人简介、学术经历、博士学位论文和奖励。论文题目链接至 `paper/` 中的全文 PDF 或出版商页面，博士学位论文与美国专利题目分别链接至 `paper/` 和 `patent/` 中的 PDF。论文通讯作者以姓名右上角 `*` 标注。在审论文和在审专利按要求不展示，首页不设置 News、Research Interests 或 Awards and Honors 区块。项目中不包含参考主页作者的个人数据、照片或学术成果。
 
 ## 页面结构
 
@@ -33,7 +33,7 @@
 
 ## 添加论文
 
-在 `publications.html` 的 Journal Papers 或 Conference Papers 单一列表中复制一个 `<li>` 条目并替换内容。论文按出版时间倒序排列，显示编号从列表底部的 `[J1]`、`[C1]` 开始向上连续递增。需要突出主页作者时，作者列表使用 `<strong>D. Shi</strong>`；在每位通讯作者姓名后添加 `<sup class="corresponding-marker">*</sup>`，共同通讯作者均需标注。全文 PDF 放入 `paper/` 目录，并将论文题目包裹为指向该 PDF 的链接；不展示 WOS 或 EI 检索号。Google Scholar 主页链接放在论文页标题之后。
+在 `publications.html` 的 Journal Papers 或 Conference Papers 单一列表中复制一个 `<li>` 条目并替换内容。论文按出版时间倒序排列，显示编号从列表底部的 `[J1]`、`[C1]` 开始向上连续递增。需要突出主页作者时，作者列表使用 `<strong>D. Shi</strong>`；在每位通讯作者姓名后添加 `<sup class="corresponding-marker">*</sup>`，共同通讯作者均需标注。论文题目链接至 `paper/` 目录中可公开分享的全文 PDF，或通过 DOI 链接至出版商页面。不展示 WOS 或 EI 检索号。Google Scholar 主页链接放在论文页标题之后。
 
 未提供的 DOI、Code 或 Slides 链接可以先删除；不要长期保留 `href="#"` 占位链接。
 
